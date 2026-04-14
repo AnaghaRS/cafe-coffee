@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Cafe — Craft Coffee &amp; Ritual</title>
+    <meta
+      name="description"
+      content="A premium café experience — small-batch roasts, immersive 3D storytelling, and calm ritual."
+    />
+    <meta property="og:image" content="assets/og-cover.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="assets/og-cover.svg" />
+    <link rel="icon" href="assets/coffee-logo-removebg-preview.png" type="image/png" sizes="any" />
+    <link rel="apple-touch-icon" href="assets/coffee-logo-removebg-preview.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preload" as="image" href="assets/coffeecup-removebg-preview.png" />
+    <link rel="preload" as="image" href="assets/coffeepaper2-removebg-preview.png" />
+    <link rel="preload" as="image" href="assets/frappe-removebg-preview%20(1).png" />
+  </head>
+  <body>
+    <!-- ── Header ── -->
+    <header class="site-header" id="site-header">
+      <div class="site-header__inner">
+        <a href="#home" class="logo logo--with-mark">
+          <canvas
+            class="logo__mark logo__mark--png png-canvas"
+            data-png-src="assets/coffee-logo-removebg-preview.png"
+            width="120"
+            height="44"
+            role="img"
+            aria-label="Coffee Cafe"
+          ></canvas>
+          <span class="logo__text">Coffee<span>.</span>Cafe</span>
+        </a>
+        <nav aria-label="Primary">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#home">About Us</a></li>
+            <li><a href="#interactive">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#visit">Reserve Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="btn-cta" href="#reserve">
+          <span>Reserve</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile nav overlay -->
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <main>
+      <!-- 1. Home / Hero ── -->
+      <section class="home" id="home">
+        <div class="row">
+          <div class="content">
+            <h3>About Us</h3>
+            <p class="section__lead">
+              At Coffee Cafe, coffee is more than a drink. It is an experience, a ritual, and a moment of connection. We craft exceptional coffee with carefully sourced beans, roasted with precision and served with care.
+            </p>
+            <p class="section__lead">
+              Our cafe is a warm and inviting space where conversations flow, creativity thrives, and every visit feels like home. From your morning espresso to a quiet work session, we make every moment memorable.
+            </p>
+            <a href="#menu" class="btn">explore our menu</a>
+          </div>
+          <div class="image">
+            <canvas
+              id="main-home-image"
+              class="main-home-image png-canvas"
+              data-png-src="assets/frappe-removebg-preview (1).png"
+              role="img"
+              aria-label="Fresh coffee hero drink"
+            ></canvas>
+          </div>
+        </div>
+        <div class="image-slider" aria-label="Home drink slider">
+          <canvas
+            class="home-slide is-active png-canvas"
+            data-png-src="assets/coffeecup-removebg-preview.png"
+            data-slide-src="assets/coffeecup-removebg-preview.png"
+            role="button"
+            aria-label="Show coffee cup"
+          ></canvas>
+          <canvas
+            class="home-slide png-canvas"
+            data-png-src="assets/coffee_paper-removebg-preview.png"
+            data-slide-src="assets/coffee_paper-removebg-preview.png"
+            role="button"
+            aria-label="Show coffee paper"
+          ></canvas>
+          <canvas
+            class="home-slide png-canvas"
+            data-png-src="assets/coldcoffee-removebg-preview.png"
+            data-slide-src="assets/coldcoffee-removebg-preview.png"
+            role="button"
+            aria-label="Show cold coffee"
+          ></canvas>
+        </div>
+      </section>
+
+      <hr class="section-divider" aria-hidden="true" />
+
+      <!-- 2. Our Story: pointer-driven PNG tilt -->
+      <section class="section showcase-interactive has-grain" id="interactive">
+        <div class="showcase-interactive__grid">
+          <div class="reveal">
+            <p class="section__label section__label--with-bean">Our Story</p>
+            <h2 class="section__title">A journey from passion to every perfect cup.</h2>
+            <p class="section__lead">
+              Our story began with a simple love for coffee and a dream to create a place where people can slow down and enjoy life's little moments. Inspired by global coffee culture and local traditions, Coffee Cafe brings people together through meaningful conversations and exceptional craft.
+            </p>
+            <p class="section__lead">
+              Every cup reflects the work of farmers, roasters, and baristas who pour heart into every detail. As we grow, our mission stays the same: serve exceptional coffee, create unforgettable experiences, and be the place you always come back to.
+            </p>
+          </div>
+          <div class="interactive__media tilt-card" id="interactive-panel">
+            <canvas
+              id="interactive-product-img"
+              class="interactive__product-img png-canvas"
+              data-png-src="assets/nuts-removebg-preview.png"
+              role="img"
+              aria-label="Hazelnut praline drink"
+            ></canvas>
+            <span class="interactive-hint">Move pointer</span>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-divider" aria-hidden="true" />
+
+      <!-- 3. Carousel: single PNG→canvas + GSAP spin + synced background -->
+      <section class="menu-carousel" id="menu">
+        <div class="menu-carousel__grain" aria-hidden="true"></div>
+        <div class="menu-carousel__bg" aria-hidden="true"></div>
+        <div class="menu-carousel__waves" aria-hidden="true">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path
+              class="wave-outer"
+              d="M100 20 C140 60 160 100 100 180 C40 100 60 60 100 20 Z"
+              fill="#5c4033"
+              opacity="0.35"
+            />
+            <path
+              class="wave-inner"
+              d="M100 50 C125 80 135 110 100 160 C65 110 75 80 100 50 Z"
+              fill="#5c4033"
+              opacity="0.2"
+            />
+          </svg>
+        </div>
+        <div class="menu-carousel__inner">
+          <div class="reveal">
+            <p class="section__label section__label--with-bean">Menu showcase</p>
+            <h2 class="section__title" style="margin: 0 auto 0.5rem; max-width: none">Signature pours</h2>
+            <p class="section__lead" style="margin: 0 auto; max-width: 48ch">
+              Every transparent drink cutout in <code class="social-preview__code">assets/</code> — one canvas swaps PNGs; GSAP spins while colors and copy track each pour.
+            </p>
+          </div>
+          <div class="carousel-layout">
+            <button type="button" class="carousel-arrow" data-carousel="prev" aria-label="Previous coffee">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+            <div class="carousel-can-wrap">
+              <canvas
+                id="carousel-product-img"
+                class="carousel__product-img png-canvas"
+                data-png-src="assets/frappe-removebg-preview (1).png"
+                role="img"
+                aria-label="Menu highlight drink"
+              ></canvas>
+            </div>
+            <button type="button" class="carousel-arrow" data-carousel="next" aria-label="Next coffee">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+          <div class="carousel-text">
+            <div class="carousel-text__inner">Signature chocolate frappe</div>
+            <div class="carousel-text__price">Blended · $5.40</div>
+          </div>
+          <div class="carousel-track" role="tablist" aria-label="Coffee selection"></div>
+        </div>
+      </section>
+
+      <!-- 4. Reserve Experience -->
+      <section class="landing-feature has-grain" id="visit">
+        <div class="landing-feature__center">
+          <div class="reveal reserve-feature__intro">
+            <p class="section__label section__label--with-bean">Reserve Experience</p>
+            <h2 class="section__title reserve-feature__title">Book your table for golden-hour coffee.</h2>
+            <p class="section__lead reserve-feature__lead">
+              Secure your seat for tasting flights, slow brews, and chef-paired sweets in an intimate cafe atmosphere.
+            </p>
+            <div class="reserve-feature__chips">
+              <span>Private tables</span>
+              <span>Tasting flights</span>
+              <span>Chef-paired desserts</span>
+            </div>
+          </div>
+          <div class="landing-feature__visual">
+            <div
+              class="landing__media landing-canvas-wrap reveal reveal-delay-1"
+              id="reserve"
+              tabindex="0"
+              role="button"
+              aria-label="Featured reserve drink"
+            >
+              <canvas
+                id="landing-product-img"
+                class="landing__product-img png-canvas"
+                data-png-src="assets/caramel_coffee-removebg-preview.png"
+                role="img"
+                aria-label="Reserve featured drink"
+              ></canvas>
+            </div>
+          </div>
+          <div class="reserve-feature__footer reveal reveal-delay-2">
+            <p class="landing-hint">Tap the card for a preview interaction</p>
+            <a href="#contact" class="reserve-feature__btn">Reserve your visit</a>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-divider" aria-hidden="true" />
+
+      <!-- 5. Atmosphere: CSS paper backdrop + 2D particle/steam canvases -->
+      <!--
+      <section class="particle-section" id="atmosphere" aria-label="Ambient atmosphere">
+        <div class="particle-section__backdrop" aria-hidden="true"></div>
+        <canvas id="particle-canvas" aria-hidden="true"></canvas>
+        <canvas id="steam-canvas" aria-hidden="true"></canvas>
+        <canvas id="three-bg-canvas" aria-hidden="true"></canvas>
+        <div class="particle-section__content reveal">
+          <div class="particle-section__beans" aria-hidden="true"></div>
+          <p class="section__label">Atmosphere</p>
+          <h2 class="section__title" style="margin: 0 auto 0.75rem">Steam, bubbles, and soft light.</h2>
+          <p class="section__lead" style="margin: 0 auto">
+            Light steam and dust drift across the section while paper texture softens the backdrop.
+          </p>
+        </div>
+      </section>
+      -->
+
+      <!-- Bean to Barista section removed -->
+    </main>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-section__inner">
+        <div class="contact-section__copy reveal">
+          <canvas
+            class="contact-section__logo png-canvas"
+            data-png-src="assets/coffee-logo-removebg-preview.png"
+            width="140"
+            height="48"
+            role="img"
+            aria-label="Coffee Cafe wordmark"
+          ></canvas>
+          <p class="section__label section__label--with-bean">Contact</p>
+          <h2 id="contact-heading" class="contact-section__title">Plan your next coffee ritual with Coffee Cafe.</h2>
+          <p class="contact-section__lead">
+            Reach out for reservations, private tastings, or collaborations. Our team responds quickly during cafe hours.
+          </p>
+          <ul class="contact-section__list">
+            <li><strong>Email:</strong> reservations@noircafe.studio</li>
+            <li><strong>Phone:</strong> +1 (415) 555-0148</li>
+            <li><strong>Address:</strong> 128 Goldleaf Lane, Downtown District</li>
+            <li><strong>Hours:</strong> Daily, 7:30 AM - 10:00 PM</li>
+          </ul>
+        </div>
+        <form class="contact-section__card reveal reveal-delay-2" aria-label="Contact Coffee Cafe">
+          <label>
+            Full name
+            <input type="text" name="name" placeholder="Enter your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="Tell us your preferred date, guests, and request."></textarea>
+          </label>
+          <button type="button">Send request</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer site-footer--grain" id="footer">
+      <div class="site-footer__inner">
+        <div class="logo logo--with-mark">
+          <canvas
+            class="logo__mark logo__mark--png logo__mark--footer png-canvas"
+            data-png-src="assets/coffee-logo-removebg-preview.png"
+            width="100"
+            height="36"
+            role="img"
+            aria-label="Coffee Cafe"
+          ></canvas>
+          <span class="logo__text">Coffee<span>.</span>Cafe</span>
+        </div>
+        <p class="footer-meta">About us, our story, crafted coffee, and memorable cafe moments.</p>
+        <div class="footer-bottom">
+          <ul class="footer-links">
+            <li><a href="#home">About Us</a></li>
+            <li><a href="#interactive">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#visit">Reserve Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <p class="footer-copyright">&copy; 2026 Coffee Cafe. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/preload-assets.js"></script>
+    <script src="js/png-to-canvas.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

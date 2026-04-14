@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a1a0f"/>
+      <stop offset="50%" stop-color="#1a1209"/>
+      <stop offset="100%" stop-color="#3d2914"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <text x="600" y="280" text-anchor="middle" fill="#f5ebe0" font-family="Georgia, serif" font-size="72" font-weight="600">Noir Caf�</text>
+  <text x="600" y="360" text-anchor="middle" fill="#c4a574" font-family="system-ui, sans-serif" font-size="28">Craft coffee &amp; ritual</text>
+  <circle cx="600" cy="480" r="8" fill="#c4a574" opacity="0.6"/>
+</svg>
